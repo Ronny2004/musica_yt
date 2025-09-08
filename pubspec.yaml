@@ -30,18 +30,24 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+<<<<<<< HEAD
   shared_preferences: ^2.2.2
 
   just_audio: ^0.9.42
   youtube_explode_dart: ^2.2.3
   audio_session: ^0.1.18
+=======
+>>>>>>> 021d994f157e46d656647fe929c5b4ea5f4b7bc0
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+<<<<<<< HEAD
   flutter_dotenv: ^6.0.0
   http: ^1.5.0
   youtube_player_iframe: ^5.2.2
+=======
+>>>>>>> 021d994f157e46d656647fe929c5b4ea5f4b7bc0
 
 dev_dependencies:
   flutter_test:
@@ -52,7 +58,11 @@ dev_dependencies:
   # activated in the `analysis_options.yaml` file located at the root of your
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
+<<<<<<< HEAD
   flutter_lints: ^6.0.0
+=======
+  flutter_lints: ^5.0.0
+>>>>>>> 021d994f157e46d656647fe929c5b4ea5f4b7bc0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -64,8 +74,11 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+<<<<<<< HEAD
   assets:
     - .env
+=======
+>>>>>>> 021d994f157e46d656647fe929c5b4ea5f4b7bc0
 
   # To add assets to your application, add an assets section, like this:
   # assets:

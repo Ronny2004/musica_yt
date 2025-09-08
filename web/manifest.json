@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
     "name": "Música YouTube",
     "short_name": "MusicYT",
     "start_url": "/",
@@ -6,6 +7,15 @@
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
     "description": "Reproduce y organiza tu música favorita desde YouTube.",
+=======
+    "name": "musica_yt",
+    "short_name": "musica_yt",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "A new Flutter project.",
+>>>>>>> 021d994f157e46d656647fe929c5b4ea5f4b7bc0
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
